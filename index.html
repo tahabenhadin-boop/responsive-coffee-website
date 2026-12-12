@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee</title>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="./coffee-favicon.svg?v=2">
+    <link rel="shortcut icon" href="./coffee-favicon.svg?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <!--Linking Font Awesome for icons-->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Miniver&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--Header / Navbar-->
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">&#9749;Coffee</h2>
+            </a>
+            <ul class="nav-menu" id="primary-menu">
+                <button id="menu-close-button" class="fas fa-times" type="button" aria-label="Close menu" aria-controls="primary-menu"></button>
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars" type="button" aria-label="Open menu" aria-controls="primary-menu" aria-expanded="false"></button>
+        </nav>
+    </header>
+    <main>
+            <!--Hero Section-->
+         <section class="hero-section" id="home">
+        <div class="section-content">
+            <div class="hero-details">
+                <h2 class="title">Best Coffee</h2>
+                <h3 class="subtitle">Make your day great with our Special Coffee!</h3>
+                <p class="description">Welcome to our coffee paradise,where every bean tells a story and every cup sparks joy.</p>
+
+                <div class="buttons">
+                    <a href="#" class="button order-now">Order Now</a>
+                    <a href="#contact" class="button contact-us">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="./images/coffee-hero-section.png" alt="coffee" class="hero-image">
+            </div>
+        </div>
+    </section>
+    <section class="about-section" id="about">
+        <div class="section-content">
+            <div class="about-image-wrapper">
+                <img src="./images/about-image.jpg" alt="About" class="about-image">
+            </div>
+            <div class="about-details">
+                <h2 class="section-title">
+                    About Us
+                </h2>
+                <p class="text">
+                    Coffee Berndorf is a traditional Austrian coffeehouse and bakery located at Alexanderstraße 16 in Berndorf, Austria (housed in the former Kaffeekonditorei Stangl)
+                </p>
+                <div class="social-link-list">
+                    <a href="" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="menu-section" id="menu">
+        <div class="section-content">
+            <h2 class="section-title">Our Menu</h2>
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <img src="./images/hot-beverages.png" alt="Steaming cup of hot coffee" class="menu-image">
+                    <h3 class="name">Hot Beverages</h3>
+                    <p class="text">Rich, freshly brewed coffee made to warm you up and brighten your day.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="./images/cold-beverages.png" alt="Chilled coffee with ice" class="menu-image">
+                    <h3 class="name">Cold Beverages</h3>
+                    <p class="text">Smooth, refreshing iced coffee and cool sips for every sunny afternoon.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="./images/refreshment.png" alt="Colorful fruit refreshments" class="menu-image">
+                    <h3 class="name">Refreshments</h3>
+                    <p class="text">Fresh fruit drinks blended for a crisp, naturally refreshing pick-me-up.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="./images/special-combo.png" alt="Coffee and a pastry combo" class="menu-image">
+                    <h3 class="name">Special Combos</h3>
+                    <p class="text">Your favorite coffee paired with a little something delicious on the side.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="./images/desserts.png" alt="Assorted coffee shop desserts" class="menu-image">
+                    <h3 class="name">Desserts</h3>
+                    <p class="text">Treat yourself to cakes and sweet bites, baked for a perfect coffee break.</p>
+                </li>
+                <li class="menu-item">
+                    <img src="./images/burger-frenchfries.png" alt="Burger served with golden fries" class="menu-image">
+                    <h3 class="name">Quick Bites</h3>
+                    <p class="text">Made-to-order savory favorites for when you’re craving something satisfying.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="testimonials-section" id="testimonials">
+        <div class="section-content">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="swiper testimonials-swiper">
+              <div class="swiper-wrapper">
+                <article class="swiper-slide testimonial-card">
+                    <img src="./images/user-1.jpg" alt="Customer Sarah Johnson" class="testimonial-image">
+                    <h3 class="name">Sarah Johnson</h3>
+                    <p class="feedback">“The coffee is rich and smooth, and the atmosphere makes this my favorite place to slow down.”</p>
+                    <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </article>
+                <article class="swiper-slide testimonial-card">
+                    <img src="./images/user-2.jpg" alt="Customer James Wilson" class="testimonial-image">
+                    <h3 class="name">James Wilson</h3>
+                    <p class="feedback">“Lovely staff, excellent espresso, and desserts that are always hard to resist.”</p>
+                    <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </article>
+                <article class="swiper-slide testimonial-card">
+                    <img src="./images/user-3.jpg" alt="Customer Emily Harris" class="testimonial-image">
+                    <h3 class="name">Emily Harris</h3>
+                    <p class="feedback">“A cozy little coffee spot with something delicious for every kind of coffee break.”</p>
+                    <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </article>
+                <article class="swiper-slide testimonial-card">
+                    <img src="./images/user-4.jpg" alt="Customer Michael Thompson" class="testimonial-image">
+                    <h3 class="name">Michael Thompson</h3>
+                    <p class="feedback">“Friendly service and consistently great coffee. I love stopping in on my way to work.”</p>
+                    <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </article>
+                <article class="swiper-slide testimonial-card">
+                    <img src="./images/user-5.jpg" alt="Customer Olivia Martinez" class="testimonial-image">
+                    <h3 class="name">Olivia Martinez</h3>
+                    <p class="feedback">“The cold coffee is a favorite, and the relaxed atmosphere makes every visit special.”</p>
+                    <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </article>
+              </div>
+              <div class="swiper-pagination"></div>
+              <button class="swiper-button-prev" type="button" aria-label="Previous testimonial"></button>
+              <button class="swiper-button-next" type="button" aria-label="Next testimonial"></button>
+            </div>
+        </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+        <div class="section-content">
+            <h2 class="section-title">Our Gallery</h2>
+            <ul class="gallery-list">
+                <li class="gallery-item"><img src="./images/gallery-1.jpg" alt="Coffee prepared and served at our cafe" loading="lazy"></li>
+                <li class="gallery-item"><img src="./images/gallery-2.jpg" alt="A fresh cafe drink ready to enjoy" loading="lazy"></li>
+                <li class="gallery-item"><img src="./images/gallery-3.jpg" alt="A cozy moment at the coffee shop" loading="lazy"></li>
+                <li class="gallery-item"><img src="./images/gallery-4.jpg" alt="Coffee and treats from our menu" loading="lazy"></li>
+                <li class="gallery-item"><img src="./images/gallery-5.jpg" alt="A selection of cafe favorites" loading="lazy"></li>
+                <li class="gallery-item"><img src="./images/gallery-6.jpg" alt="A freshly made coffee shop special" loading="lazy"></li>
+            </ul>
+        </div>
+    </section>
+    <section class="contact-section" id="contact">
+        <div class="section-content">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-details">
+                    <h3>We’d love to hear from you</h3>
+                    <p>Have a question or a favorite coffee to share? Send us a message or stop by our coffeehouse.</p>
+                    <p class="contact-detail"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Alexanderstraße 16, Berndorf, Austria</span></p>
+                    <p class="contact-detail"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i><span>Good coffee and a warm welcome await.</span></p>
+                </div>
+                <form class="contact-form"
+                    action="https://formspree.io/f/mrpkpweo"
+                    method="POST">
+                    <label for="contact-name">Your name</label>
+                    <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                    <label for="contact-email">Your email</label>
+                    <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                    <label for="contact-subject">Subject</label>
+                    <input id="contact-subject" name="subject" type="text" placeholder="How can we help?" required>
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                    <button class="button submit-button" type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="section-content footer-content">
+            <a href="#home" class="footer-logo"><span aria-hidden="true">&#9749;</span> Coffee</a>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="footer-socials" aria-label="Social media">
+                <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="#contact" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="#contact" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+            <p class="footer-copyright">© 2026 Coffee. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
+
